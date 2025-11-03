@@ -1,0 +1,12 @@
+﻿{
+  "prompt": "Salome oil portrait. direct gaze at viewer, cold transactional expression—NOT sultry warmth, NOT innocent seduction. Copper-bronze bra with medallions, teal headscarf trailing, night sky arches.",
+  "negative_prompt": "no neon, no modern props, no CGI gloss, no text, no watermark",
+  "size_mode": "4k",
+  "ratio": "16:9",
+  "outputs": 1,
+  "image_inputs": [
+    "artifacts/salome_master_plate_20251031_112942_01.png"
+  ],
+  "sequential_mode": "disabled",
+  "notes": "api test"
+}

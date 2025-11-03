@@ -1,0 +1,7 @@
+fastapi==0.114.0
+uvicorn[standard]==0.30.1
+python-dotenv==1.0.1
+pydantic==2.12.3
+requests==2.32.3
+replicate==0.24.0
+Pillow==10.4.0

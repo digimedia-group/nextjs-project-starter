@@ -1,0 +1,26 @@
+
+# Secrets
+.env
+*.key
+
+# Data (don't commit generated content)
+storage/
+logs/
+prompts/
+
+# Python
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
